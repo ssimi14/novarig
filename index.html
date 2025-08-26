@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NovaRig — Configurateur PC</title>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+  <header>
+    <h1>NovaRig</h1>
+    <button id="themeToggle">🌙/☀️</button>
+  </header>
+  <main>
+    <section class="config">
+      <h2>Configurateur</h2>
+      <div class="grid">
+        <label>CPU
+          <select id="cpu">
+            <option>Ryzen 5 7600</option>
+            <option>Ryzen 7 7800X3D</option>
+          </select>
+        </label>
+        <label>GPU
+          <select id="gpu">
+            <option>RTX 4060</option>
+            <option>RTX 5060 Ti</option>
+          </select>
+        </label>
+        <label>RAM
+          <select id="ram">
+            <option>16 GB</option><option selected>32 GB</option>
+          </select>
+        </label>
+        <label>Storage
+          <select id="ssd">
+            <option>1 TB NVMe</option><option>2 TB NVMe</option>
+          </select>
+        </label>
+      </div>
+      <div class="summary" id="summary"></div>
+    </section>
+  </main>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
